@@ -9,7 +9,7 @@ A esto existen dos respuestas que te invito a revisar:
 1. [¿Como puedo colaborar como editor del blog?](asd)
 1. [¿Como puedo colaborar en el desarrollo del blog?](asd)
 
-Si tienes mas preguntas
+Si tienes mas preguntas puedes escribir a julio.sguz@gmail.com
 
 > Cuando el equipo incorpora los valores de compromiso, coraje, foco, apertura
 > y respeto, la transparencia, inspección y adaptación se materializan y
