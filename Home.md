@@ -1,1 +1,18 @@
-Welcome to the gdgcochabamba.github.io wiki!
+Hola a todos!
+
+Bienvenidos a la wiki de nuestro blog :)
+
+Si llegaste aquí es porque quizas te preguntas ¿Como puedo colaborar?
+
+A esto existen dos respuestas que te invito a revisar:
+
+1. [¿Como puedo colaborar como editor del blog?](asd)
+1. [¿Como puedo colaborar en el desarrollo del blog?](asd)
+
+Si tienes mas preguntas
+
+> Cuando el equipo incorpora los valores de compromiso, coraje, foco, apertura
+> y respeto, la transparencia, inspección y adaptación se materializan y
+> fomentan la confianza en todo el mundo. 
+
+
