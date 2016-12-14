@@ -14,6 +14,9 @@ Nuestro blog usa [Jekyll](https://jekyllrb.com/), el cual crea contenido estatic
 
 ## ¿Existe algun proceso de validación para que el articulo sea publicado?
 Sí, existe. El proceso se detalla a continuación:
+- Crear un branch con el nombre del post 
+- Escribir el post en la carpeta "_posts"
+- Luego de terminar, se debera hacer un pull request hacia el branch master, para poder revisar el articulo que se envio(este punto ira cambiando con el tiempo)
 
 ## ¿Por qué no se usa alguna opción distinta?
 - Usar GitHub Pages es gratuito
