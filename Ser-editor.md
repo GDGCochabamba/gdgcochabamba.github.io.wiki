@@ -1,4 +1,29 @@
-Nuestro blog usa [Jekyll](https://jekyllrb.com/), el cual crea contenido estatico, escrito enteramente usando [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). 
+## Overview
+Nuestro blog usa [Jekyll](https://jekyllrb.com/), el cual crea contenido estatico, escrito enteramente usando [Markdown](https://es.wikipedia.org/wiki/Markdown). 
 
 > Markdown es un lenguaje de marcado ligero creado por John Gruber [1] que trata de conseguir la máxima legibilidad y facilidad de publicación tanto en su forma de entrada como de salida, inspirándose en muchas convenciones existentes para marcar mensajes de correo electrónico usando texto plano. (from Wikipedia)
+
+## ¿Como puedo ser editor del blog?
+1. Debes tener cuenta en GitHub
+1. Deberas formar parte del canal "blog-editores" en Slack del GDG Cochabamba. Puedes escribir a: julio.sguz@gmail.com para mas detalle.
+
+## ¿Qué necesito conocer para participar como editor?
+1. Conocer y entender lo basico para usar Git y GitHub (traer cambios, enviar cambios, crear un nuevo branch, hacer un pull request)
+1. Conocer como crear un post en Jekyll y tenerlo instalado (el conocer el lenguaje ruby es opcional) [https://jekyllrb.com/docs/installation/](https://jekyllrb.com/docs/installation/)
+1. Conocer lo basico para escribir usando Markdown [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+## ¿Existe algun proceso de validación para que el articulo sea publicado?
+Sí, existe. El proceso se detalla a continuación:
+
+## ¿Por qué no se usa alguna opción distinta?
+- Usar GitHub Pages es gratuito
+- Es la opción mas sencilla actualmente
+- Apoyar el uso de Git y GitHub
+
+
+
+
+
+
+
 
