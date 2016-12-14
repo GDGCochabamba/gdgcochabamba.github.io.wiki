@@ -18,6 +18,9 @@ Sí, existe. El proceso se detalla a continuación:
 - Escribir el post en la carpeta "_posts"
 - Luego de terminar, se debera hacer un pull request hacia el branch master, para poder revisar el articulo que se envio(este punto ira cambiando con el tiempo)
 
+## ¿Como escribo un post usando Jekyll?
+Proximamente...
+
 ## ¿Por qué no se usa alguna opción distinta?
 - Usar GitHub Pages es gratuito
 - Es la opción mas sencilla actualmente
