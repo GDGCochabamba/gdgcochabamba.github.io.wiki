@@ -5,7 +5,7 @@ Nuestro blog usa [Jekyll](https://jekyllrb.com/), el cual crea contenido estatic
 
 ## ¿Como puedo ser editor del blog?
 1. Debes tener cuenta en GitHub
-1. Deberas formar parte del canal "blog-editores" en Slack del GDG Cochabamba. Puedes escribir a: julio.sguz@gmail.com para mas detalle.
+1. Deberas formar parte del canal "blog-team" en Slack del GDG Cochabamba. Puedes escribir a: julio.sguz@gmail.com para mas detalle.
 
 ## ¿Qué necesito conocer para participar como editor?
 1. Conocer y entender lo basico para usar Git y GitHub (traer cambios, enviar cambios, crear un nuevo branch, hacer un pull request)
