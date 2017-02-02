@@ -45,7 +45,7 @@ Sí, existe. El proceso se detalla a continuación:
 
    *Este texto esta en cursiva*
 
-   **Este texto esta en cursiva**
+   **Este texto esta en negrita**
 
    _Usted **puede** combinarlos_
 
