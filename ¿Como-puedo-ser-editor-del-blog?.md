@@ -34,6 +34,7 @@ Sí, existe. El proceso se detalla a continuación:
     *Este texto esta en cursiva*  
     **Este texto esta en negrita**
     *Usted **puede** combinarlos*
+
    *Este texto esta en cursiva*
    **Este texto esta en cursiva**
    *Usted **puede** combinarlos*
@@ -46,6 +47,7 @@ Sí, existe. El proceso se detalla a continuación:
 * Item 2
   * Item 2-a
   * Item 2-b
+
 ###Enlaces
     [GitHub](http://github.com)
 [GitHub](http://github.com)
