@@ -26,8 +26,6 @@ Sí, existe. El proceso se detalla a continuación:
 
 ## ¿Cuál es la sintaxis de Markdown?
 
-## ¿Cuál es la sintaxis de Markdown?
-
 ###  Encabezados
 
     #### Título 1
