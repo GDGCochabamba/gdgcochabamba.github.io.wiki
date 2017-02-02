@@ -19,10 +19,10 @@ Sí, existe. El proceso se detalla a continuación:
 - Luego de terminar, se debera hacer un pull request hacia el branch master, para poder revisar el articulo que se envio(este punto ira cambiando con el tiempo)
 
 ## ¿Como escribo un post usando Jekyll?
-- Clonar repositorio del blog de GitHub a su computadora.  https://git-scm.com/book/es/v1/Fundamentos-de-Git-Obteniendo-un-repositorio-Git#Clonando-un-repositorio-existente
-- Instalar Ruby y Jekyll en tu computadora. https://github.com/GDGCochabamba/gdgcochabamba.github.io/blob/master/README.md
+- [Clonar repositorio del blog de GitHub a su computadora.  ](https://git-scm.com/book/es/v1/Fundamentos-de-Git-Obteniendo-un-repositorio-Git#Clonando-un-repositorio-existente)
+- [Instalar Ruby y Jekyll en tu computadora.](https://github.com/GDGCochabamba/gdgcochabamba.github.io/blob/master/README.md) 
 - Crear un archivo dentro de la carpeta **posts** con  extención Markdown o Html.
--  Redactar Post en el mismo archivo en Markdown o Html.https://guides.github.com/features/mastering-markdown/
+- [ Redactar Post en el mismo archivo en Markdown o Html.](https://guides.github.com/features/mastering-markdown/) 
 
 
 
