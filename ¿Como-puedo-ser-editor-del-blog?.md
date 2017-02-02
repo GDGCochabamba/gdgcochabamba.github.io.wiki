@@ -25,31 +25,45 @@ Sí, existe. El proceso se detalla a continuación:
 - [ Redactar Post en el mismo archivo  Markdown o Html.](https://guides.github.com/features/mastering-markdown/) 
 
 ## ¿Cuál es la sintaxis de Markdown?
+
+## ¿Cuál es la sintaxis de Markdown?
+
 ###  Encabezados
-`#### Título 1
-##### Título 2`
+
+    #### Título 1
+	##### Título 2
+
+
 #### Título 1	
 ##### Título 2
-###  Énfasis
-`*Este texto esta en cursiva*
-**Este texto esta en cursiva**
-*Usted **puede** combinarlos*`
 
-*Este texto esta en cursiva*
-**Este texto esta en cursiva**
-*Usted **puede** combinarlos*
+###  Énfasis
+
+    *Este texto esta en cursiva*  
+    **Este texto esta en negrita**
+    *Usted **puede** combinarlos*
+
+   *Este texto esta en cursiva*
+   **Este texto esta en cursiva**
+   *Usted **puede** combinarlos*
+
 ###  Listas
-`* Item 1
- * Item 2
-   * Item 2-a
-   * Item 2-b`
+
+    * Item 1
+    * Item 2
+      * Item 2-a
+      * Item 2-b
+
+
 * Item 1
 * Item 2
   * Item 2-a
   * Item 2-b
 
+
 ###Enlaces
-`[GitHub](http://github.com)`
+
+    [GitHub](http://github.com)
 [GitHub](http://github.com)
 
 ## ¿Por qué no se usa alguna opción distinta?
