@@ -44,7 +44,9 @@ Sí, existe. El proceso se detalla a continuación:
     *Usted **puede** combinarlos*
 
    *Este texto esta en cursiva*
+
    **Este texto esta en cursiva**
+
    *Usted **puede** combinarlos*
 
 ###  Listas
