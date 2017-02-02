@@ -31,14 +31,16 @@ Sí, existe. El proceso se detalla a continuación:
 #### Título 1	
 ##### Título 2
 ###  Énfasis
-
-    *Este texto esta en cursiva*  
-    **Este texto esta en negrita**
+    *Este texto esta en cursiva*
+    **Este texto esta en cursiva**
     *Usted **puede** combinarlos*
 
 *Este texto esta en cursiva*
 **Este texto esta en cursiva**
 *Usted **puede** combinarlos*
+
+ 
+
 
 ###  Listas
     * Item 1
